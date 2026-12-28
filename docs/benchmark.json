@@ -1,0 +1,38 @@
+{
+  "gpu": "Tesla T4",
+  "model": "openai/clip-vit-base-patch32",
+  "results": [
+    {
+      "setup": "CPU, batch 1",
+      "photos_per_second": 3.1
+    },
+    {
+      "setup": "CPU, batch 32",
+      "photos_per_second": 11.7
+    },
+    {
+      "setup": "GPU fp32, batch 1",
+      "photos_per_second": 138.6
+    },
+    {
+      "setup": "GPU fp32, batch 8",
+      "photos_per_second": 318.9
+    },
+    {
+      "setup": "GPU fp32, batch 32",
+      "photos_per_second": 391.0
+    },
+    {
+      "setup": "GPU fp32, batch 64",
+      "photos_per_second": 380.2
+    },
+    {
+      "setup": "GPU fp16, batch 32",
+      "photos_per_second": 1598.4
+    },
+    {
+      "setup": "GPU fp16, batch 64",
+      "photos_per_second": 1510.5
+    }
+  ]
+}

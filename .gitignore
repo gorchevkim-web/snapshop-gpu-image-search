@@ -1,0 +1,11 @@
+.venv/
+data/
+__pycache__/
+*.log
+setup-log.txt
+.env
+.env.*
+.pytest_cache/
+*.crdownload
+tests-log.txt
+publish-log.txt
